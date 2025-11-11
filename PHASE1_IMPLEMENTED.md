@@ -124,3 +124,4 @@ python -m src.main --config configs/graphite-lichen.yaml --output outputs/test.p
 The optimizations are automatic and will use all available CPU cores efficiently.
 
 
+
