@@ -1,0 +1,25 @@
+seed: 7
+palette: fog-ridge
+image:
+  width: 3840
+  height: 2160
+  supersample: 2
+  margin: 54
+growth:
+  closed: false
+  seeds: 7
+  seed_radius_px: [200, 600]
+  points_per_seed: 112
+  d0: 2.2
+  k_sep: 0.35
+  k_bend: 0.30  # Increased for more interesting curves
+  k_ext: 0.12   # Increased to work with the new radial field
+  damping: 0.95 # Reduced for more dynamic growth
+  max_iters: 3600
+  max_points: 680000
+render:
+  fog_strength: 0.3
+  thickness_min: 0.55
+  thickness_max: 2.9
+  blur_sigma: 0.4
+  grain_strength: 0.016

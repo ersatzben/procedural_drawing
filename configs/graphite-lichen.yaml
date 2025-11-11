@@ -1,0 +1,25 @@
+seed: 1337
+palette: graphite-lichen
+image:
+  width: 3840
+  height: 2160
+  supersample: 2
+  margin: 48
+growth:
+  closed: false
+  seeds: 12
+  seed_radius_px: [160, 520]
+  points_per_seed: 192
+  d0: 2.25
+  k_sep: 0.34
+  k_bend: 0.25  # Increased to allow more curvature and interesting shapes
+  k_ext: 0.20   # Increased since we now have a field - this controls the push outward
+  damping: 0.95 # Reduced from default 0.98 to allow more motion
+  max_iters: 3200
+  max_points: 650000
+render:
+  fog_strength: 0.24
+  thickness_min: 0.6
+  thickness_max: 3.0
+  blur_sigma: 0.38
+  grain_strength: 0.014

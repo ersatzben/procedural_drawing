@@ -1,0 +1,26 @@
+seed: 181204
+palette: ink-ivory
+image:
+  width: 3840
+  height: 2160
+  supersample: 3
+  margin: 42
+growth:
+  # Updated parameters to work with the new radial field
+  closed: false
+  seeds: 512
+  seed_radius_px: [150, 520]
+  points_per_seed: 50
+  d0: 2.15
+  k_sep: 0.33
+  k_bend: 0.06  # Increased for more interesting curves
+  k_ext: 0.02   # Increased to work with radial field
+  damping: 0.98 # Reduced for more dynamic growth
+  max_iters: 3400
+  max_points: 640000
+render:
+  fog_strength: 0.02
+  thickness_min: 0.15
+  thickness_max: 10.0
+  blur_sigma: 0.32
+  grain_strength: 0.005

@@ -1,0 +1,25 @@
+seed: 2024
+palette: calm-coral
+image:
+  width: 3840
+  height: 2160
+  supersample: 2
+  margin: 60
+growth:
+  closed: false
+  seeds: 5
+  seed_radius_px: [180, 580]
+  points_per_seed: 104
+  d0: 2.35
+  k_sep: 0.32
+  k_bend: 0.28  # Increased to allow more curvature
+  k_ext: 0.10   # Increased - now that field exists, this will push growth outward
+  damping: 0.94 # Reduced to allow more dynamic motion
+  max_iters: 3400
+  max_points: 620000
+render:
+  fog_strength: 0.18
+  thickness_min: 0.7
+  thickness_max: 3.2
+  blur_sigma: 0.36
+  grain_strength: 0.010
