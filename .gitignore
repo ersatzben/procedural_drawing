@@ -24,3 +24,7 @@ outputs/
 # Mac/Linux
 .DS_Store
 Thumbs.db
+
+# Large installers
+*.sh
+Anaconda*.sh
